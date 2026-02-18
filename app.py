@@ -1,4 +1,4 @@
-%%writefile maize-doctor/app.py
+
 import streamlit as st
 from PIL import Image
 from utils.weather import get_weather
